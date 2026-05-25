@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechSolutions</title>
+  <style>
+    :root { --azul: #1A3A5C; --dorado: #C9944A; }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; color: #444; }
+    a { text-decoration: none; color: inherit; }
+
+   
+    header {
+      background: var(--azul);
+      padding: 16px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky; top: 0;
+    }
+    .logo { 
+        color: #fff; 
+        font-size: 1.3rem; 
+        font-weight: bold; 
+    }
+    .logo span { 
+        color: var(--dorado); 
+    }
+    nav a { 
+        color: rgba(255,255,255,.8); 
+        margin-left: 24px; 
+        font-size: .9rem; 
+    }
+    nav a:hover { 
+        color: #fff; 
+    }
+    nav a.btn { 
+        background: var(--dorado); 
+        color: var(--azul); 
+        padding: 7px 16px; 
+        border-radius: 4px; 
+        font-weight: bold; }
+
+    
+    #inicio { background: var(--azul); color: #fff; text-align: center; padding: 80px 5%; }
+    #inicio h1 { font-size: 2.4rem; margin-bottom: 16px; }
+    #inicio h1 span { color: var(--dorado); }
+    #inicio p { color: rgba(255,255,255,.7); max-width: 500px; margin: 0 auto 32px; line-height: 1.7; }
+    .btns { display: flex; gap: 12px; justify-content: center; }
+    .btns a { padding: 11px 26px; border-radius: 4px; font-weight: bold; }
+    .btns .p { background: var(--dorado); color: var(--azul); }
+    .btns .o { border: 2px solid rgba(255,255,255,.4); color: #fff; }
+
+    
+    section { padding: 70px 5%; max-width: 960px; margin: 0 auto; }
+    section:nth-of-type(even) { background: #f5f7fa; max-width: 100%; }
+    section:nth-of-type(even) > div { max-width: 960px; margin: 0 auto; }
+    .tag { font-size: .75rem; font-weight: bold; letter-spacing: 2px; text-transform: uppercase; color: var(--dorado); }
+    h2 { font-size: 1.9rem; color: var(--azul); margin: 8px 0 16px; }
+    p.lead { color: #666; line-height: 1.75; margin-bottom: 32px; }
+
+    
+    .dos-col { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+    .dos-col p { color: #666; line-height: 1.75; margin-bottom: 12px; }
+    .stats { display: flex; flex-direction: column; gap: 14px; }
+    .stat { border-left: 4px solid var(--dorado); padding: 14px 18px; background: #eef1f5; }
+    .stat b { font-size: 2rem; color: var(--azul); display: block; }
+    .stat span { font-size: .85rem; color: #777; }
+
+    
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 32px; }
+    .card { background: #fff; border-top: 3px solid var(--dorado); padding: 24px 20px; border-radius: 6px; }
+    .card h3 { color: var(--azul); margin-bottom: 8px; font-size: 1rem; }
+    .card p { font-size: .88rem; color: #777; line-height: 1.6; }
+
+    
+    .dos-col form { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 12px; 
+    }
+    .fila { 
+    display: grid; 
+    grid-template-columns: 1fr 1fr; 
+    gap: 12px; 
+    }
+
+    label { 
+    font-size: .78rem; 
+    font-weight: bold; 
+    text-transform: uppercase; 
+    color: var(--azul); 
+    display: block; 
+    margin-bottom: 4px; 
+}
+    input, select, textarea {
+      width: 100%; 
+      padding: 9px 12px; 
+      border: 2px solid #ddd; 
+      border-radius: 4px;
+      font-family: Arial, sans-serif; 
+      font-size: .9rem; 
+      color: #333; 
+      background: #f5f7fa;
+    }
+    input:focus, select:focus, textarea:focus { border-color: var(--dorado); outline: none; }
+    textarea { min-height: 100px; resize: vertical; }
+    button { background: var(--azul); color: #fff; border: none; padding: 12px; border-radius: 4px; font-size: .95rem; font-weight: bold; cursor: pointer; }
+    button:hover { background: #244e7a; }
+
+    footer { background: var(--azul); color: rgba(255,255,255,.5); text-align: center; padding: 22px; font-size: .83rem; }
+    footer b { color: var(--dorado); }
+
+    @media (max-width: 650px) {
+      .dos-col, .grid, .fila { grid-template-columns: 1fr; }
+      nav a:not(.btn) { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Tech<span>Solutions</span></div>
+  <nav>
+    <a href="#nosotros">Sobre Nosotros</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#contacto">Contacto</a>
+    <a href="#contacto" class="btn">Consultar</a>
+  </nav>
+</header>
+
+<section id="inicio" style="max-width:100%; padding:80px 5%;">
+  <h1>Soluciones que <span>impulsan</span> tu negocio</h1>
+  <p>Profesionales dedicados a hacer crecer tu empresa con estrategias claras y resultados medibles.</p>
+  <div class="btns">
+    <a href="#servicios" class="p">Ver Servicios</a>
+    <a href="#contacto"  class="o">Contáctanos</a>
+  </div>
+</section>
+
+<section id="nosotros">
+  <div class="dos-col">
+    <div>
+      <div class="tag">Sobre Nosotros</div>
+      <h2>Comprometidos con tu éxito</h2>
+      <p>Firma de consultoría con más de 15 años ayudando a organizaciones a alcanzar su máximo potencial.</p>
+      <p>Trabajamos de la mano con cada cliente, diseñando soluciones a medida que generan impacto real.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>15+</b><span>Años de experiencia</span></div>
+      <div class="stat"><b>320+</b><span>Clientes satisfechos</span></div>
+      <div class="stat"><b>98%</b><span>Tasa de satisfacción</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="servicios" style="max-width:100%; background:#f5f7fa;">
+  <div style="max-width:960px; margin:0 auto;">
+    <div class="tag">Servicios</div>
+    <h2>¿Qué hacemos por tu empresa?</h2>
+    <div class="grid">
+      <div class="card"><h3>Consultoría Estratégica</h3><p>Identificamos oportunidades y definimos el camino hacia tus objetivos.</p></div>
+      <div class="card"><h3>Transformación Digital</h3><p>Integramos tecnología que mejora eficiencia y experiencia del cliente.</p></div>
+      <div class="card"><h3>Gestión del Talento</h3><p>Atracción, retención y formación del capital humano.</p></div>
+      <div class="card"><h3>Análisis de Datos</h3><p>Datos convertidos en decisiones inteligentes y accionables.</p></div>
+      <div class="card"><h3>Gestión de Riesgos</h3><p>Protegemos la continuidad y reputación de tu empresa.</p></div>
+      <div class="card"><h3>Optimización de Procesos</h3><p>Eliminamos ineficiencias y reducimos costos operativos.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contacto">
+  <div class="dos-col">
+    <div>
+      <div class="tag">Contacto</div>
+      <h2>Hablemos de tu proyecto</h2>
+      <p class="lead">Respondemos en menos de 24 horas hábiles.</p>
+      <p>📞 +34 900 123 456</p>
+      <p style="margin:8px 0;">✉️ hola@corpelite.com</p>
+      <p>📍 Av. Diagonal 456, Barcelona</p>
+    </div>
+    <form action="#" method="post">
+      <div class="fila">
+        <div><label>Nombre *</label><input type="text" name="nombre" required /></div>
+        <div><label>Apellido *</label><input type="text" name="apellido" required /></div>
+      </div>
+      <div><label>Correo *</label><input type="email" name="email" required /></div>
+      <div><label>Empresa</label><input type="text" name="empresa" /></div>
+      <div>
+        <label>Servicio</label>
+        <select name="servicio">
+          <option value="">Selecciona...</option>
+          <option>Consultoría Estratégica</option>
+          <option>Transformación Digital</option>
+          <option>Gestión del Talento</option>
+          <option>Análisis de Datos</option>
+          <option>Gestión de Riesgos</option>
+          <option>Optimización de Procesos</option>
+        </select>
+      </div>
+      <div><label>Mensaje *</label><textarea name="mensaje" required></textarea></div>
+      <button type="submit">Enviar Mensaje</button>
+    </form>
+  </div>
+</section>
+
+<footer><p>© 2025 <b>TechSolutions</b>. Todos los derechos reservados.</p></footer>
+
+</body>
+</html>
